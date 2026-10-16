@@ -1,0 +1,265 @@
+[
+ {
+  "id": 43400,
+  "channel": "TheConspiracyHole",
+  "text": "Kanas City, Missouri (1906)\n\nWhat great American cities looked like a century ago…\n\nTHREAD",
+  "branch": "Irrelevant (default)",
+  "taxonomy": {
+   "Tactic": [
+    "Irrelevant (default)"
+   ],
+   "Role": [
+    "Not malicious"
+   ],
+   "Feature": [
+    "Number",
+    "Individual (lay User)",
+    "Public figure",
+    "No",
+    "Human vs bot",
+    "Human",
+    "Identity",
+    "Actual",
+    "Type of activism",
+    "Others"
+   ],
+   "Target": [
+    "Group",
+    "Others"
+   ],
+   "Vulnerability": [
+    "Active crisis"
+   ]
+  }
+ },
+ {
+  "id": 1676,
+  "channel": "covid",
+  "text": "BOMBSHELL: New-Found Emails Prove Biden White House Hid COVID Vaccine Harms from the Public\n\nNaomi Wolf: “You can’t kill Americans … knowingly without the okay of the President because you’re literally burning up too much political capital.”\n\nFollow @covid 🦠",
+  "branch": "Discourse manipulation",
+  "taxonomy": {
+   "Tactic": [
+    "Discourse manipulation",
+    "Evidence collage"
+   ],
+   "Role": [
+    "Malicious (spreader)"
+   ],
+   "Feature": [
+    "Number",
+    "Unclear",
+    "Human vs bot",
+    "Unclear",
+    "Identity",
+    "Unclear",
+    "Type of activism",
+    "Conspiracy"
+   ],
+   "Target": [
+    "Undetermined"
+   ],
+   "Vulnerability": [
+    "Active crisis"
+   ]
+  }
+ },
+ {
+  "id": 55806,
+  "channel": "geoingenierieinfo",
+  "text": "#CambioClimatico #NoconMiVoto \n\n🇦🇷 Javier Milei da un giro y se compromete con el acuerdo climático de París.\n\n📰 Noticia: Rolod \nℹ️ Fuente: DROPBEAR \n☢️ ÍNDICE TEMÁTICO DEL CANAL",
+  "branch": "Fake",
+  "taxonomy": {
+   "Tactic": [
+    "Fake",
+    "Documents (Forgery)",
+    "Uncorroborated anonymous sourcing (Anonymity)"
+   ],
+   "Role": [
+    "Not malicious"
+   ],
+   "Feature": [
+    "Number",
+    "Individual (lay User)",
+    "Human vs bot",
+    "Human",
+    "Type of activism",
+    "Politics"
+   ],
+   "Target": [
+    "Individual"
+   ],
+   "Vulnerability": [
+    "Active crisis"
+   ]
+  }
+ },
+ {
+  "id": 1172,
+  "channel": "Somosrealistas",
+  "text": "Escucha hasta el final.\n\nCanal de información de la verdad\nhttps://t.me/Somosrealistas",
+  "branch": "Others",
+  "taxonomy": {
+   "Tactic": [
+    "Others",
+    "Spam"
+   ],
+   "Role": [
+    "Malicious (spreader)",
+    "Creator"
+   ],
+   "Feature": [
+    "Number",
+    "Individual (lay User)",
+    "Public figure",
+    "No",
+    "Human vs bot",
+    "Human",
+    "Identity",
+    "Actual",
+    "Type of activism",
+    "Conspiracy"
+   ],
+   "Target": [
+    "Undetermined"
+   ],
+   "Vulnerability": [
+    "Wedge issue"
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "channel": "Verdadesofenden",
+  "text": "El cinismo de una marxista blanqueadora de ETA y amiga del terrorista Otegui en twitter",
+  "branch": "Hate Speech",
+  "taxonomy": {
+   "Tactic": [
+    "Hate Speech",
+    "Political"
+   ],
+   "Role": [
+    "Not malicious"
+   ],
+   "Feature": [
+    "Number",
+    "Individual (lay User)",
+    "Human vs bot",
+    "Human",
+    "Type of activism",
+    "Politics"
+   ],
+   "Target": [
+    "Group"
+   ],
+   "Vulnerability": [
+    "Wedge issue"
+   ]
+  }
+ },
+ {
+  "id": 122148,
+  "channel": "RedPillDealer4833",
+  "text": "https://x.com/JudiciaryGOP/status/1742317937413722545?s=20",
+  "branch": "Document manipulation",
+  "taxonomy": {
+   "Tactic": [
+    "Document manipulation",
+    "Recontextualized media"
+   ],
+   "Role": [
+    "Malicious (spreader)",
+    "Unclear"
+   ],
+   "Feature": [
+    "Number",
+    "Unclear",
+    "Human vs bot",
+    "Human",
+    "Identity",
+    "Actual",
+    "Type of activism",
+    "Politics"
+   ],
+   "Target": [
+    "Group",
+    "Political",
+    "Individual"
+   ],
+   "Vulnerability": [
+    "Election period"
+   ]
+  }
+ },
+ {
+  "id": 32844,
+  "channel": "sntx_cosmic",
+  "text": "✊🏻🤡🏳️‍🌈 Manifestante por el DNU de Milei: “Nos quita todos los derechos a les que son inquilines y a les trabajadores”\n\n⚡️🏛🇦🇷 Milei: “Lo vamos a lograr: vamos a salir adelante. Le estamos poniendo toda la fuerza y estamos haciendo todo lo necesario para que salgamos lo más rápido posible”.\n\nt.me/sntx_cosmic 😏",
+  "branch": "Hate Speech+Others",
+  "taxonomy": {
+   "Tactic": [
+    "Hate Speech",
+    "Others"
+   ],
+   "Role": [
+    "Malicious (spreader)",
+    "Creator"
+   ],
+   "Feature": [
+    "Number",
+    "Individual (lay User)",
+    "Human vs bot",
+    "Cyborg",
+    "Identity",
+    "Actual",
+    "Type of activism",
+    "Politics"
+   ],
+   "Target": [
+    "Group",
+    "Minorities"
+   ],
+   "Vulnerability": [
+    "Wedge issue"
+   ]
+  }
+ },
+ {
+  "id": 1090,
+  "channel": "PVardon",
+  "text": "🎤 « Menton, porte d’entrée de la France, est aujourd’hui le symbole de tous les renoncements face à l’immigration. Renoncements de Darmanin et de l’Etat qui prétendent qu’ils n’accueilleront pas de migrants de Lampedusa alors qu’ils sont déjà dans nos rues, renoncements des LR qui prétendent vouloir mettre les migrants dans des avions mais les logent avec le Conseil départemental dans des hôtels ! »\n\nAujourd’hui en déjeuner-débat à Menton avec les militants Reconquête.",
+  "branch": "Discourse manipulation+Hate Speech",
+  "taxonomy": {
+   "Tactic": [
+    "Hate Speech",
+    "Racism",
+    "Discourse manipulation",
+    "Captious language",
+    "Emotion contagious",
+    "Targeted harassment"
+   ],
+   "Role": [
+    "Malicious (spreader)",
+    "Creator"
+   ],
+   "Feature": [
+    "Type of activism",
+    "Politics",
+    "Identity",
+    "Actual",
+    "Human vs bot",
+    "Human",
+    "Number",
+    "Individual (lay User)"
+   ],
+   "Target": [
+    "Group",
+    "Political",
+    "Individual",
+    "Activist"
+   ],
+   "Vulnerability": [
+    "Active crisis"
+   ]
+  }
+ }
+]

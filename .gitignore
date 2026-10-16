@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+analysis/_*.json
+analysis/_scorer.py
+data/corpus/*.json
+output/

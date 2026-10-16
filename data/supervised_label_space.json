@@ -1,0 +1,325 @@
+{
+ "Tactic": [
+  [
+   "Irrelevant (default)"
+  ],
+  [
+   "Discourse manipulation",
+   "Emotion contagious"
+  ],
+  [
+   "Discourse manipulation",
+   "Captious language"
+  ],
+  [
+   "Discourse manipulation",
+   "Evidence collage"
+  ],
+  [
+   "Discourse manipulation",
+   "Targeted harassment"
+  ],
+  [
+   "Discourse manipulation",
+   "Distributed amplification"
+  ],
+  [
+   "Fake",
+   "Documents (Forgery)",
+   "Uncorroborated anonymous sourcing (Anonymity)"
+  ],
+  [
+   "Discourse manipulation",
+   "Testimonial"
+  ],
+  [
+   "Document manipulation",
+   "Recontextualized media"
+  ],
+  [
+   "Discourse manipulation",
+   "Reputation management"
+  ],
+  [
+   "Hate Speech",
+   "Racism"
+  ],
+  [
+   "Discourse manipulation",
+   "Gaming an algorithm"
+  ],
+  [
+   "Discourse manipulation"
+  ],
+  [
+   "Others",
+   "Viral slogans"
+  ],
+  [
+   "Hate Speech",
+   "Political"
+  ],
+  [
+   "Hate Speech"
+  ],
+  [
+   "Fake",
+   "Multimedia",
+   "Cheap"
+  ],
+  [
+   "Others",
+   "Trolling"
+  ],
+  [
+   "Others",
+   "Spam"
+  ],
+  [
+   "Others"
+  ],
+  [
+   "Others",
+   "Memes"
+  ],
+  [
+   "Fake",
+   "Multimedia"
+  ],
+  [
+   "Document manipulation"
+  ],
+  [
+   "Fake",
+   "Documents (Forgery)"
+  ],
+  [
+   "Fake"
+  ]
+ ],
+ "Role": [
+  [
+   "Not malicious"
+  ],
+  [
+   "Malicious (spreader)",
+   "Creator"
+  ],
+  [
+   "Malicious (spreader)"
+  ],
+  [
+   "Malicious (spreader)",
+   "Unclear"
+  ],
+  [
+   "Malicious (spreader)",
+   "Not creator"
+  ]
+ ],
+ "Target": [
+  [
+   "Undetermined"
+  ],
+  [
+   "Group",
+   "Political"
+  ],
+  [
+   "Group",
+   "Minorities"
+  ],
+  [
+   "Group",
+   "Activist"
+  ],
+  [
+   "Group",
+   "Others"
+  ],
+  [
+   "Group"
+  ],
+  [
+   "Individual",
+   "Activist"
+  ],
+  [
+   "Individual"
+  ],
+  [
+   "Group",
+   "Scientific/medical"
+  ],
+  [
+   "Individual",
+   "Political"
+  ],
+  [
+   "Individual",
+   "Others"
+  ],
+  [
+   "Individual",
+   "Scientific/medical"
+  ],
+  [
+   "Individual",
+   "Minorities"
+  ]
+ ],
+ "Vulnerability": [
+  [
+   "Active crisis"
+  ],
+  [
+   "Breaking news event"
+  ],
+  [
+   "Wedge issue"
+  ],
+  [
+   "Election period"
+  ]
+ ],
+ "Number": [
+  [
+   "Number",
+   "Individual (lay User)"
+  ],
+  [
+   "Number",
+   "Unclear"
+  ],
+  [
+   "Number",
+   "Group"
+  ],
+  [
+   "Number",
+   "Group",
+   "Public entity",
+   "No"
+  ],
+  [
+   "Number",
+   "Individual (lay User)",
+   "Public figure",
+   "No"
+  ],
+  [
+   "Number",
+   "Individual (lay User)",
+   "Public figure"
+  ],
+  [
+   "Number",
+   "Individual (lay User)",
+   "Public figure",
+   "Yes (influencer)"
+  ],
+  [
+   "Number",
+   "Group",
+   "Public entity"
+  ],
+  [
+   "Number",
+   "Group",
+   "Public entity",
+   "Yes"
+  ],
+  [
+   "Number",
+   "Group",
+   "Public entity",
+   "Yes",
+   "Influencer company (public relations/marketing firm)"
+  ]
+ ],
+ "Human vs bot": [
+  [
+   "Human vs bot",
+   "Human"
+  ],
+  [
+   "Human vs bot",
+   "Unclear"
+  ],
+  [
+   "Human vs bot",
+   "Bot"
+  ],
+  [
+   "Human vs bot",
+   "Cyborg"
+  ]
+ ],
+ "Identity": [
+  [
+   "Identity",
+   "Actual"
+  ],
+  [
+   "Identity",
+   "Unclear"
+  ],
+  [
+   "Identity",
+   "Impersonation"
+  ]
+ ],
+ "Type of activism": [
+  [
+   "Type of activism",
+   "Conspiracy"
+  ],
+  [
+   "Type of activism",
+   "Politics"
+  ],
+  [
+   "Type of activism",
+   "Others"
+  ],
+  [
+   "Type of activism",
+   "Politics",
+   "Extremism"
+  ],
+  [
+   "Type of activism",
+   "Extremism"
+  ],
+  [
+   "Type of activism",
+   "Extremism",
+   "Politics"
+  ],
+  [
+   "Type of activism",
+   "Conspiracy",
+   "Politics"
+  ],
+  [
+   "Type of activism",
+   "Politics",
+   "Conspiracy"
+  ],
+  [
+   "Type of activism",
+   "Politics",
+   "Others"
+  ],
+  [
+   "Type of activism",
+   "Conspiracy",
+   "Others"
+  ],
+  [
+   "Type of activism",
+   "Others",
+   "Politics"
+  ]
+ ]
+}

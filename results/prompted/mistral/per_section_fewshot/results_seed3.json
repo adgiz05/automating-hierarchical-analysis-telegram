@@ -1,0 +1,2474 @@
+[
+    {
+        "channel": "Anti_Covid_19_vaccine_group",
+        "id": 3,
+        "message": "Welcome!",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Unclear",
+                    "Human vs bot",
+                    "Unclear",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "antivaxxforms",
+        "id": 77,
+        "message": "Data out of Israel suggests it is actually people who have been 'vaccinated' that are spreading not just Covid - but a new mutant strain of it.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Scientific/medical"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "antivaxxforms",
+        "id": 89,
+        "message": "'Vaccine' bioweapon kills another sports icon.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Captious language"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "antivaxxforms",
+        "id": 95,
+        "message": "Having achieved 'critical mass' with millions of newly 'vaccinated' (infected) people - authorities will allow freedom of movement again to allow faster spread of mutations",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Captious language"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "poskiepo",
+        "id": 174,
+        "message": "⚡️ Nesulaukė Naujųjų metų - negyvas prie autobusų stotelės. Be išorinių smurto žymių.\n\nsekite 👉 @poskiepo",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Others"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Breaking news event"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "poskiepo",
+        "id": 176,
+        "message": "Pirmadienį staiga ir netikėtai mirė Francisco „Paco” Gonzalezas, skelbiama jo šeimai sukurtame „GoFundMe” puslapyje.\n\nprenumeruokite 👉 @infalt\n\nPlačiau:\nhttps://infa.lt/82996/staiga-ir-netiketai-mire-28-metu-amziaus-vandensvydzio-treneris/",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Breaking news event"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "poskiepo",
+        "id": 180,
+        "message": "12-metis Naujojo Džersio berniukas staiga mirė per futbolo treniruotę\n\nPo to, kai per futbolo treniruotę vietiniame aikštyne Niuarke (Naujojo Džersio valstija) jų 12-metis sūnus susmuko ir staiga mirė, šeimai kyla klausimų.\n\nPranešama, kad berniukas Elijah Jordan Brown-Garcia kartu su savo komanda \"Essex County Predators\" West Side Park futbolo aikštėje atliko pratimus, kai nugriuvo.\n\nKomandos pareigūnai teigia, kad E. Brownas-Garcia tuo metu nebuvo įsitraukęs į intensyvią veiklą, praneša News 12.\n\n\"Jokio kontakto. Tai buvo tiesiog pratybos bėgant pirmyn ir atgal. Jis nesusidūrė\", - sakė jo motina Ravena Brown. \"Jis buvo sveikas vaikas... Nežinau, kodėl penktadienio vakaras buvo jo diena\".\n\nhttps://www.breitbart.com/sports/2023/02/19/12-year-old-new-jersey-boy-dies-suddenly-during-football-practice/",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Fake",
+                    "Multimedia",
+                    "Others"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Influencer company (public relations/marketing firm)",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Others"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Breaking news event"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "poskiepo",
+        "id": 181,
+        "message": "⚡️ „Mergaitė pamokos metu sukniubo, bandyta ją atgaivinti, bet buvo konstatuota mirtis. Pirminiais duomenimis, mergaitė jautėsi gerai, sveikatos problemomis nesiskundė. Nėra duomenų, kad mirusi mergaitė būtų vartojusi narkotines medžiagas, prie jos ir tarp jos daiktų nebuvo rasta jokių draudžiamų daiktų ar draudžiamų medžiagų“, – komentavo L.Banienė. \n\nsekite 👉 @poskiepo",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Not creator"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Breaking news event"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "vaccinati",
+        "id": 42,
+        "message": "El 12 de diciembre de 2020, el voluntario llamado Deepak Maravi recibió una vacuna de prueba en el People's Medical College de Bhopal. Fue encontrado muerto nueve días después en su casa, el 21 de diciembre de 2020. La investigación sobre la causa de la muerte continúa.\n\nEl voluntario de 42 años de Bhopal murió apenas 10 días después de haber participado en el ensayo clínico de la vacuna en un hospital privado de Bhopal.\n\nhttps://www.timesnownews.com/india/article/bhopal-man-dies-10-days-after-being-administered-covaxin-during-vaccination-dry-run-mp-govt-initiates-probe/705056\n\n@thetruthmakeusfree",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Testimonial"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Not creator"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Individual",
+                    "Others"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "vaccinati",
+        "id": 43,
+        "message": "Seguimos...\n\nhttps://www.ocregister.com/2021/01/26/health-care-worker-dies-after-second-dose-of-covid-vaccine-investigations-underway/\n\n@thetruthmakeusfree",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "FaithAndFolk2",
+        "id": 10493,
+        "message": "@FaithAndFolk2",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Unclear",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "FaithAndFolk2",
+        "id": 10527,
+        "message": "@FaithAndFolk2",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Unclear",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "HomeschoolEducation",
+        "id": 138,
+        "message": "The US Army’s Forgotten Food Miracle\nAnd 126 Superfoods That You Can Store Without Refrigeration for Years\nPDF\n\nThis lost survival food knowledge is so organized that anyone, even people with absolutely no prior cooking or stockpiling experience can take advantage of it. \n\nWith over 126 forgotten survival foods and storage hacks “The Lost Superfoods” is a vital book to place in your survival stockpile.\n\nYou will also find exact nutritional values for each food you add so that at all times you know exactly how many macro nutrients such as fat, carbs and protein your body is getting…and how many more you still need.\n\nMy goal with “The Lost Superfoods” is to have as many American households as possible prepared with 3, 6 and even 1 year’s worth or more of long-lasting superfoods to survive a local emergency like a hurricane or a country wide disruption like a pandemic or a total grid collapse.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Others",
+                    "Spam"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Extremism"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "QAnon17_Awakening",
+        "id": 1072,
+        "message": "Jamie Lee Curtis involved in child trafficking like the rest of the celebrities no surprise…\n\nJoin » PizzaGateLEAKS",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Hate Speech",
+                    "Political"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "Yes (influencer)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Individual",
+                    "Others"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "RestoredPuritanism",
+        "id": 520,
+        "message": "Novit Enim Dominus Qui Sunt Eius:\n\"The Lord knows those that are his own.\"\nPart of a slightly longer fervid phrase, spoken at the ᴬᴰ1209 Albigensian Crusade, known iconically by the less formal translation \"let God sort them out;\" in reference to 2 Timothy 2:19.\n\nThe spirit of this exclamation being to write off a segment of your own, for the purpose of thoroughness.\n\nFollowing the standards of racial purity I've expressed and hold to, a minority of persons in MENA today would suit these standards, and rightly so (they would genuinely be White).\n\nHowever they're such a rarity that it would be better practice to simply write off the entire region. Any individual you find in the MENA region that appears to be free of foreign racial admixture, has a high statistical chance of being a false negative due to either limitations in testing, or genetic recombination.\n\nPut the \"blond Arab\" stock images to rest, maintain racial isolation from MENA and after they fade away, we'll let God sort them out.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Hate Speech",
+                    "Racism"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Extremism"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Minorities"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "RestoredPuritanism",
+        "id": 540,
+        "message": "False Dilemma:\nOften we are given the dilemma \"would you rather your child marry a black Christian or a White pagan\", with the expectation that Christians must pick the former. They would not.\n\n1 Timothy 5:8\n⁸ But if any provide not for his own, and specially for those of his own house [race], he hath denied the faith, and is worse than an infidel.\n\nScripture tells us that someone against his people (race) is worse than an infidel. It of course implies an infidel (heathen) is still bad, just not as bad; as well as implying you should care for those of your people (race) regardless if Christian or not.\n\nWe argue that Nons can't be Christians, so the choices are left with \"black heathen vs White heathen\". The former can't change their race, but the latter can change (correct) their faith.\n\nUltimately you should be both White and Christian, but the former isn't something you can convert to, so only they of the two presented have the possibility of becoming White Christians.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Hate Speech",
+                    "Racism"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Extremism"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Minorities"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "awekening1111",
+        "id": 254,
+        "message": "Do aliens exist? Poll finds Utahns don’t think so - Deseret News\nhttps://www.deseret.com/2021/7/1/22554337/poll-utahns-cynical-about-aliens-ufos-sen-mitt-romney-fascinated-not-fearful-federal-report",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Influencer company (public relations/marketing firm)",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "awekening1111",
+        "id": 255,
+        "message": "Trump doesn’t believe in aliens. What do conservatives say about UFOs? - Deseret News\nhttps://www.deseret.com/2021/6/4/22451984/is-there-a-conservative-position-on-ufos-donald-trump-barack-obama-aliens",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Influencer company (public relations/marketing firm)",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Election period"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "awekening1111",
+        "id": 258,
+        "message": "Announcing a New Plan for Solving the Mystery of Unidentified Aerial Phenomena - Scientific American\nhttps://www.scientificamerican.com/article/announcing-a-new-plan-for-solving-the-mystery-of-unidentified-aerial-phenomena/",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Company/business",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "zoomerwaffen08",
+        "id": 3903,
+        "message": "black people things",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Hate Speech",
+                    "Racism"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Extremism"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Minorities"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "AntiVac",
+        "id": 17511,
+        "message": "Vídeo que he hecho hoy sacado de un directo en facebok.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "Anti_Feminist_Gang",
+        "id": 49590,
+        "message": "Well, let's have a bit of a fun. We will ignore this scum. Let's see the reaction",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Others",
+                    "Trolling"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "Anti_Feminist_Gang",
+        "id": 49591,
+        "message": "True",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Unclear",
+                    "Human vs bot",
+                    "Unclear",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "Anti_Feminist_Gang",
+        "id": 49593,
+        "message": "Nice",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "Anti_Feminist_Gang",
+        "id": 49597,
+        "message": "Hmm",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "AntivaccineUpdates",
+        "id": 7,
+        "message": "Let's Conquer YouTube\nhttps://m.youtube.com/channel/UC3V01Bcz6hjdEfwm_ic2seQ",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Others",
+                    "Swarming"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Others"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "AntivaccineUpdates",
+        "id": 15,
+        "message": "Unvaccinated People & People against Vaccine Must Start a parallel economy like Jobs/Company/Institute/Shopping Malls and other every basic needs necessary things which are needed for survival. We must not only resist, we must also be ready to face future challenges. \n\nSoon there will be each and every institution who will restrict Unvaccinated people.\n\nResist. And in the same time try to create alternatives to everything.\n\nJoin @AntiVaccineUpdates",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Distributed amplification"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Extremism"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Others"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis",
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "AntivaccineUpdates",
+        "id": 35,
+        "message": "There is something called Immune system. And people better try to trust their body instead of becoming a Victim of Great Reset\n\nJoin @AntiVaccineUpdates",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Captious language"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis",
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "AntivaccineUpdates",
+        "id": 40,
+        "message": "@AntiVaccineUpdates",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "AntivaccineUpdates",
+        "id": 46,
+        "message": "Say no to vaccine passports  Together Declaration \nhttps://youtu.be/JcpGbZL6Jvc\n\nTogether Declaration - represents more than 200 organisations, business groups, campaigners and professionals from the UK who have come together because they are gravely concerned about where the introduction of vaccine passports could lead.\n\nThey warn that now is the moment, when we must recognise that we are going too far by requiring medical certification just to participate in normal life.\n\nIt has never been about a virus, its all about control! \n\nhttps://togetherdeclaration.org/\n\nJoin @AntiVaccineUpdates",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Distributed amplification"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Not creator"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Influencer company (public relations/marketing firm)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Others"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis",
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "DrDeBenito",
+        "id": 1225,
+        "message": "Informe The Epoch Times: Investigadores encuentran que las vacunas COVID están causalmente relacionadas con una mayor mortalidad y estiman 17 millones de muertes\n\nhttps://www.theepochtimes.com/health/covid-vaccines-causally-linked-to-increased-mortality-resulting-in-17-million-deaths-scientific-report-5499001\n\nLINK REPORTE:\nhttps://correlation-canada.org/wp-content/uploads/2023/09/2023-09-17-Correlation-Covid-vaccine-mortality-Southern-Hemisphere-cor.pdf\n\nCreo que son 5 minutos muy elocuentes. Preparándonos para lo que ha de hacer su efecto. Quien siembra vientos...",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Fake",
+                    "Documents (Forgery)",
+                    "Uncorroborated anonymous sourcing (Anonymity)",
+                    "Document manipulation",
+                    "Typesquatting"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Influencer company (public relations/marketing firm)",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Scientific/medical"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "Dr_Angel_Ruiz_Valdepe_as",
+        "id": 14005,
+        "message": "‼️👉 Los investigadores no encuentran evidencia de la eficacia del requisito de mascarilla Corona para los niños\n\n \"Durante el período del coronavirus, en muchos países era obligatorio que los niños llevaran mascarilla desde la edad de escuela primaria en adelante en las escuelas, instituciones públicas, tiendas, consultorios médicos, autobuses y trenes. Algunos de los estudios científicos que justificaban las mascarillas eran erróneos ; transmisión o protección contra la infección No hubo virus Sars-Cov2 a través de máscaras en niños, por lo que el requisito de máscara para niños no podría basarse en hallazgos científicos:\n\n Ésta es la conclusión a la que llegó un equipo de investigación formado por médicos, epidemiólogos, infectólogos y pediatras británicos y estadounidenses.  El grupo presentó un metaestudio publicado el 2 de diciembre en la revista pediátrica internacional Archives of Disease in Childhood (ADC), con sede en el Reino Unido.\n\n Un equipo dirigido por la microbióloga Johanna Sandlund investigó exhaustivamente todos los datos, encuestas y estudios que analizaban la relación entre las mascarillas para niños y la protección contra el Covid-19 durante la época del coronavirus.  Se trataba de 600 estudios científicos publicados en todo el mundo hasta febrero de 2023, que el equipo vio y revisó.  \"\n\n https://www.welt.de/forschung/article248884692/Corona-Maskenpflicht-fuer-Kinder-Forscher-find-nichten-Beweis-fuer-Wirkfühlung.html",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Document manipulation",
+                    "Typesquatting"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Not creator"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Scientific/medical"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "NCSVVIC",
+        "id": 43206,
+        "message": "47,000 subscribers here on Telegram. Please forward this to 5-10 friends so we can get up to 50k.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Gaming an algorithm"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "covidland_espanol",
+        "id": 5014,
+        "message": "Anuncio del Toronto Sick Kids Hospital que normaliza los ataques cardíacos en niños y bebés\n\nhttps://t.me/covidland_espanol",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Document manipulation",
+                    "Typesquatting"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Not creator"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Phishing",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Scientific/medical"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "eduardomenoni1",
+        "id": 447614,
+        "message": "La falsa oposición venezolana es la que más me ataca 🇻🇪 por eso Guaidó y Maduro me tienen bloqueado, porque han trabajado por años para engañar al pueblo y usan a su disidencia controlada (Eduardo Bittar) para esos fines. Pero por más que ataquen, la verdad siempre triunfa y se caen las caretas.\n\nhttps://x.com/eduardomenoni/status/1745995209060892707?s=46",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Reputation management"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "Yes (influencer)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Political"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Election period"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "heilukraine1959",
+        "id": 7138,
+        "message": "🇺🇦Ukrainian neo-Nazis.\n\nWhen you bow down to the \"West\" you must also accept all their degeneracy. \n\nPropaganda of gay literature is actively advertised to the minors where Ukrainian children are explicitly shown that it is okey for them to kiss, hug and sleep with eachother.\n\nImagine being a Ukrainian neo-Nazi and living in a constant moral paradox where you are allegedly fighting for the \"white aryan race\" and \"traditional values\" against the \"gay communist orcs\" while at the same time you have to constantly bow down to child groomers who wear Ukrainian flag thongs on their ass. \n\nSubscribe to my channels:\n@heilukraine1959 \n@heilukraine1959arab\n@heilukraine1959serb",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Hate Speech",
+                    "Racism",
+                    "Sexism",
+                    "Discourse manipulation",
+                    "Captious language",
+                    "Others",
+                    "Trolling"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Extremism"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Minorities"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "jordansather",
+        "id": 9554,
+        "message": "15% off sitewide sale - Black Friday through Cyber Monday!\n\n💪🛒\n\nhttps://www.consciousstrength.net/",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Others",
+                    "Spam"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Influencer company (public relations/marketing firm)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Others"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "medicosporlaverdadESP",
+        "id": 5086,
+        "message": "Sigue el canal de Dra. Chinda Brandolino en WhatsApp: https://whatsapp.com/channel/0029VaBFnoU4inohDLzd4z2W",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "Yes (influencer)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "supercontagiadores",
+        "id": 16579,
+        "message": "‼️ Canal recomendado hipotecas, prestamos, fraude banca: https://t.me/FraudeLegal\n\n➡️ Sobreseída una ejecución hipotecaria con la vivienda ya adjudicada\nhttps://500x20.prouespeculacio.org/2023/09/sobreseida-una-ejecucion-hipotecaria-con-la-vivienda-ya-adjudicada/",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Others",
+                    "Spam"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Others"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "supercontagiadores",
+        "id": 16580,
+        "message": "https://500x20.prouespeculacio.org/titulizaciones\n\n‼️ ¡Todo lo que debe saber!\n➡️ Los Bancos no pueden activar ejecuciones sobre una hipoteca que han titulizado por no ser ya acreedores.\n➡️ Titulización de créditos: tu hipoteca tiene vida propia en el Banco y en el más alla.\n➡️ Videos y audios de charlas, conferencias y formación sobre titulizaciones y clausulas de vencimiento anticipado.\n➡️ Nuestras noticias, documentación, comentarios y información sobre titulizaciones hipotecarias.\n➡️ Ataque al poder! … Todo lo que debes saber de los bancos y el dinero y no te explican.\n➡️ SICOM TV – Solidaritat i Comunicació\n\n‼️ ¡Todo lo que debe hacer!\n➡️ Pasos para pedir al juzgado la ANULACIÓN ejecución por titulización del crédito hipotecario.\n➡️ ¿Cómo saber si mi hipoteca está titulizada con la ley de defensa del derecho a la protección de datos del deudor? (no se busca la titulización sino si está titulizada).\n➡️ Ayuda para preparar la oposición a ejecución hipotecaria por titulización crédito.\n➡️ Enfrentar la negativa del Banco a entregar información o firmar y sellar documentación.\n➡️ Cuatro pasos seguros para librarse de la hipoteca y ganar al banco.\n➡️ Ya hay sentencias y autos favorables (23) que usan la titulización y vencimiento anticipado de la hipoteca.\n➡️ Denuncia pública, activismo social contra la banca y las titulizaciones hipotecarias.\n\n‼️ ¿Dónde debe buscar apoyo?\n➡️ Asociación 500×20\n➡️ Asociación Hipotecados Activos\n➡️ PAC Badalona\n➡️ PAH Girona-Salt\n➡️ PAHC Blanes\n➡️ PAH StopDesahucios AltMaresme\n➡️ PAH Oviedo",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Document manipulation",
+                    "Typesquatting"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Unclear"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Others"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Activist"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Active crisis"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "LA_BITACORA",
+        "id": 6878,
+        "message": "Happy NEW YEAR!",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Unclear",
+                    "Human vs bot",
+                    "Unclear",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "LA_BITACORA",
+        "id": 6880,
+        "message": "🇦🇺🎪🤯🤬\n\nHas anyone seen this before anywhere in Australia?\n\nThis was spotted opposite a Greek church in Kograh New South Wales!\n\nhttps://t.me/australiaforfreedom",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Not creator"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Conspiracy"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "LA_BITACORA",
+        "id": 6935,
+        "message": "Video from Mario",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "cv19vaccine_reactions",
+        "id": 1068,
+        "message": "“cOrReLaTiOn dOeSn’T eQuAl cAuSaTiOn!”",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Discourse manipulation",
+                    "Captious language"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "cv19vaccine_reactions",
+        "id": 1119,
+        "message": "“Unrelated. It’s just a coincidence.”\n\n“I’m thankful…” \n“I’m beyond grateful…”\n“Thankfully…”\n\n🤔",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Others",
+                    "Meme"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "deorugahaciamariposa",
+        "id": 10,
+        "message": "Pueden firmar las. Planillas impresas. En hoja oficio o imprimir la propia y hacer firmar a personas del entorno.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "No",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Election period"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "deorugahaciamariposa",
+        "id": 11,
+        "message": "Por favor explicar para que es la firma... Porque si uno solo le pide la firma sin explicar que es para derogar esta Ley ilegal. La gente teme firmar",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "deorugahaciamariposa",
+        "id": 12,
+        "message": "Los datos de la planilla deberán ser los que figuran en DNI. Nombre, apellidos y dirección",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Unclear",
+                    "Human vs bot",
+                    "Unclear",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "familiasporlaverdadcolombia",
+        "id": 3281,
+        "message": "Típico😒",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "familiasporlaverdadcolombia",
+        "id": 3303,
+        "message": "🤔🤭😅😂🤣 ¿Qué tal? 😉 https://instagram.com/concejaldelafamilia?igshid=OGQ5ZDc2ODk2ZA==",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "JustDudeChannel",
+        "id": 29525,
+        "message": "Amazon Removes ‘Racist’ Book Which Claims Jews Conspired Against Catholic Church\n\nThe book claims to have “a magnificent and imposing compilation of documents and sources of undeniable importance” which prove a great conspiracy against the Catholic church.\n\nIn the item description of the book, the authors say Judaism is an “enemy” of the Catholic church.\n\nThey also write that “Jews, Masons and Communists” are using the Catholic church to further the aims of “atheistic communism.”\n\nIn addition, they say Catholic clergymen are “betraying the Holy Church” and “assist Communists, Masons and Jews in their subversive activities.”\n\n🔗 ARTICLE\n\n📖 Read - The Plot Against The Church By Maurice Pinay - HERE: https://archive.org/details/ThePlotAgainstTheChurchByMauricePinay\n\nFollow @JustDudeChannel 😎\nRumble | Gab | Minds | Telegram |",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Hate Speech",
+                    "Anti-semitism",
+                    "Fake",
+                    "Documents (Forgery)",
+                    "Uncorroborated anonymous sourcing (Anonymity)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Malicious (spreader)",
+                    "Not creator"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "No",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Extremism"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Minorities"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "TurkiyeSonDakika",
+        "id": 19155,
+        "message": "Cumhurbaşkanı Erdoğan:\n\n “Muhalefetin mültecilere bakışı çok acımasız. 5 milyon mültecimiz var. Seçim sürecinde muhalefet, mültecileri göndereceğiz şeklinde tehditlerde bulundular. Ancak biz tam tersi, onlara biz ev sahipliği yapmaya devam edeceğiz.”",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "Yes (influencer)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Individual",
+                    "Political"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "TurkiyeSonDakika",
+        "id": 19166,
+        "message": "#SONDAKİKA | İçişleri Bakanı Ali Yerlikaya:\n\n\"Kuveytli sözde yazarın, Abdulaziz Ramih adıyla, Türkiye Cumhuriyeti pasaportuna ve Cumhuriyetimizin Kurucusu Gazi Mustafa Kemal Atatürk'e alenen hakarette bulunan çok sayıda paylaşım yaptığı belirlenmiştir.\n\nŞahsın, Atatürk’e hakarette bulunmak suçundan gözaltına alınan A.E.S'ye sosyal medya hesabından destek veren paylaşımları da tespit edilmiştir.\n\nŞahsın kimliği tespit edilmiş gerçek adının Abdülaziz E. Alhajri olduğu ve Kuveyt'te yaşadığı belirlenmiştir. Bu şahıs hakkında suç duyurusunda bulunulmuştur.\n\nKonu hassasiyetle takip edilmektedir.\"",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Company/business",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Individual",
+                    "Others"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Breaking news event"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "TurkiyeSonDakika",
+        "id": 19174,
+        "message": "Göç İdaresi, başka ilde kayıtlı olup İstanbul'da yaşayan geçici koruma kapsamındaki Suriyelilere 24 Eylül'den itibaren yaptırım uygulayacağını açıkladı.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Company/business",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Group",
+                    "Minorities"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "muhbirajans",
+        "id": 5076,
+        "message": "🔥 Esenyurt’taki kanlı baskının detayları ortaya çıktı.\n\nİddiaya göre tekel sahibinin büyük oğlu, daha önce dükkanı basanlardan birini ayağından vurdu. Kan parası ödendi ve iki aile arasında barış sağlandı.\n\nSonrasında iki aile arasında ticaret oldu ve tekel sahibi borcunu ödemedi. Bunun üzerine sosyal medyada tartışma çıktı ve şahıslar telefonları açılmayınca tekeli basmaya gitti.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Breaking news event"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "muhbirajans",
+        "id": 5077,
+        "message": "🔥 Gaziosmanpaşa'da hareket halindeki taksiye silahla ateş açıldı.\n\nSaldırıda yolcular yaralanırken, 2 çocuk babası Samet Kubiloğlu olay yerinde hayatını kaybetti.",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Unclear",
+                    "Human vs bot",
+                    "Unclear",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Unclear"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Breaking news event"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "muhbirajans",
+        "id": 5092,
+        "message": "Türk-İş Genel Başkanı Ergün Atalay: \n\n“Çalışanlara uygulanan vergi sistemi adil ve doğru değil. Çok kazanandan çok, az kazanandan az vergi alınmalı.”",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Public figure",
+                    "Yes (influencer)",
+                    "Human vs bot",
+                    "Human",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Politics"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Wedge issue"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "odatvresmi",
+        "id": 17269,
+        "message": "Apple'ın elektrikli otomobili için tarih verildi\n\n2015'ten bu yana çalışmaları devam eden Apple'ın elektrikli otomobil projesi Project Titan için yeni bir tarih verilerek, 2028'e işaret edildi.\n\n👁‍🗨 HABERİN TAMAMI...",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Influencer company (public relations/marketing firm)",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Others"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    },
+    {
+        "channel": "tamgaturk",
+        "id": 25234,
+        "message": "Muş’ta Yolcu Treni, TIR’a Çarptı: 2 Ölü, 2 Yaralı\n\n📌Kazada 25 boğa telef oldu.\n\nhttps://www.tamgaturk.com/mus-ta-yolcu-treni-tir-a-carpti-2-olu-2-yarali/70290/",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Group",
+                    "Public entity",
+                    "Yes",
+                    "Company/business",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Actual",
+                    "Type of activism",
+                    "Others"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                [
+                    "Breaking news event"
+                ]
+            ]
+        }
+    },
+    {
+        "channel": "thegoldenone",
+        "id": 3781,
+        "message": "💥📽 New Video!\n\nHow to Not Worry About the Future – The Teaching of the Rune Perthro\n\nhttps://youtu.be/I6uOmwly7Jg",
+        "taxonomy": {
+            "Tactic": [
+                [
+                    "Irrelevant (default)"
+                ]
+            ],
+            "Role": [
+                [
+                    "Not malicious"
+                ]
+            ],
+            "Feature": [
+                [
+                    "Number",
+                    "Individual (lay User)",
+                    "Human vs bot",
+                    "Bot",
+                    "Identity",
+                    "Unclear",
+                    "Type of activism",
+                    "Extremism"
+                ]
+            ],
+            "Target": [
+                [
+                    "Undetermined"
+                ]
+            ],
+            "Vulnerability": [
+                []
+            ]
+        }
+    }
+]

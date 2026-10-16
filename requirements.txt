@@ -1,0 +1,11 @@
+# Scoring and analysis only. Nothing here needs a GPU.
+matplotlib>=3.7
+
+# Running the prompted systems (a GPU and a served model are needed).
+# vllm==0.20.2
+# openai==2.36.0
+
+# Training the supervised classifier (a GPU is needed).
+# torch>=2.1
+# transformers>=4.40
+# numpy>=1.24
