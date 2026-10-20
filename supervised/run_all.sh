@@ -3,16 +3,15 @@
 # same five the LLM runs use, so the two can be reported with comparable
 # mean ± sd. Resumable: a seed whose summary.json exists is skipped.
 #
-#   Analysis/supervised/run_all.sh                    # both variants, seeds 1-5
-#   SEEDS="1 2" Analysis/supervised/run_all.sh majority
+#   supervised/run_all.sh                    # both variants, seeds 1-5
+#   SEEDS="1 2" supervised/run_all.sh majority
 set -euo pipefail
 
-REPO="$(cd "$(dirname "$0")/../.." && pwd)"
-HERE="$REPO/Analysis/supervised"
+REPO="$(cd "$(dirname "$0")/.." && pwd)"
+HERE="$REPO/supervised"
 [ $# -gt 0 ] && VARIANTS=("$@") || VARIANTS=(per-annotator majority)
 SEEDS="${SEEDS:-1 2 3 4 5}"
 
-source "$REPO/.venv-train/bin/activate"
 
 pick_gpu() {
     nvidia-smi --query-gpu=index,memory.used --format=csv,noheader,nounits \

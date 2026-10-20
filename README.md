@@ -76,6 +76,8 @@ python analysis/make_tables.py     # every table in the paper
 python analysis/make_figures.py    # every figure
 python analysis/significance.py    # Welch's t and Holm-corrected p for all 24 comparisons
 python analysis/baselines.py       # the trivial baselines and the human agreement ceiling
+python analysis/combination_details.py   # the numbers Results quotes outside the tables
+python analysis/diagnose_scorer.py       # what the scorer silently drops, as Discussion reports
 ```
 
 No number in the paper is typed by hand; each is written by one of these scripts.
